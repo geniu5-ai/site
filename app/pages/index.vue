@@ -10,6 +10,7 @@
     <FeaturesGrid />
     <CrmSection />
     <SocialProof />
+    <PricingSection />
     <CtaSection />
     <TheFooter />
   </main>

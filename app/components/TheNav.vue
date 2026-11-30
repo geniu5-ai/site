@@ -8,10 +8,10 @@ onMounted(() => {
 })
 
 const links = [
-  { label: 'Como funciona', to: '#como-funciona' },
-  { label: 'Recursos', to: '#recursos' },
-  { label: 'CRM Autônomo', to: '#crm' },
-  { label: 'Preços', to: '#precos' },
+  { label: 'Como funciona', to: '/#como-funciona' },
+  { label: 'Recursos', to: '/#recursos' },
+  { label: 'CRM Autônomo', to: '/#crm' },
+  { label: 'Preços', to: '/#precos' },
 ]
 </script>
 

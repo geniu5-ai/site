@@ -14,7 +14,8 @@ export default defineNuxtConfig({
   routeRules: {
     '/': { prerender: true },
     '/privacidade': { prerender: true },
-    '/termos': { prerender: true }
+    '/termos': { prerender: true },
+    '/lancamento': { prerender: true }
   },
 
   compatibilityDate: '2026-06-30',
