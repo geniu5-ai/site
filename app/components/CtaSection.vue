@@ -47,7 +47,7 @@ onMounted(async () => {
 
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
         <a
-          href="#"
+          href="https://app.geniusapp.pro/register"
           class="group w-full sm:w-auto px-10 py-5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-lg transition-all hover:scale-[1.04] active:scale-95 glow-green flex items-center justify-center gap-3 display"
         >
           Criar minha conta grátis
@@ -56,7 +56,7 @@ onMounted(async () => {
           </svg>
         </a>
         <a
-          href="#"
+          href="mailto:suporte@geniusapp.pro?subject=Quero%20conhecer%20o%20Genius"
           class="w-full sm:w-auto px-10 py-5 rounded-xl border border-white/15 hover:border-white/30 text-white font-semibold text-lg transition-all hover:bg-white/5"
         >
           Falar com especialista
